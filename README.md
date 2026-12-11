@@ -16,7 +16,7 @@ variable "samba_passwords" {
 }
 
 module "samba" {
-  source = "github.com/conn3xorg/circuit-samba?ref=v0.4.0"
+  source = "github.com/conn3xorg/circuit-samba?ref=v0.4.2"
 
   hosts                = { nas = "192.168.1.20" }
   ssh_private_key_file = "~/.ssh/id_ed25519"
